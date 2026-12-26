@@ -67,7 +67,7 @@ const BannerPage: React.FC<Props> = ({ onBack }) => {
 
       <div className='banner-page'>
         <img src={bannerPageIntro} alt='banner una piedra a la vez' className='banner-page-intro' />
-        <a href='https://tally.so/r/ob9bAV' target='_blank' className='banner-link'>
+        <a href='https://tally.so/r/ob9bAV' target='_blank' className='banner-link' rel="noreferrer">
           <picture className='picture-fit'>
             <source srcSet={bannerDesc1Mobile} media='(max-width: 535px)' />
             <img
@@ -151,7 +151,7 @@ const BannerPage: React.FC<Props> = ({ onBack }) => {
           </picture>
         </div>
 
-        <a href='https://tally.so/r/ob9bAV' target='_blank' className='banner-link'>
+        <a href='https://tally.so/r/ob9bAV' target='_blank' className='banner-link' rel="noreferrer">
           <picture className='picture-fit'>
             <source srcSet={customMineMobile} media='(max-width: 535px)' />
             <img src={customMine} alt='Quiero configurar el mio' className='banner-page-intro' loading='lazy' />
@@ -168,7 +168,7 @@ const BannerPage: React.FC<Props> = ({ onBack }) => {
           <img src={howToUse} alt='Modo de usos' className='banner-page-intro' loading='lazy' />
         </picture>
 
-        <a href='https://tally.so/r/ob9bAV' target='_blank' className='banner-link'>
+        <a href='https://tally.so/r/ob9bAV' target='_blank' className='banner-link' rel="noreferrer">
           <picture className='picture-fit'>
             <source srcSet={finalBannerMobile} media='(max-width: 535px)' />
             <img
