@@ -21,7 +21,7 @@ const Footer: React.FC<Props> = ({ onNavigate, currentView }) => {
         </a>
       )}
 
-      <a href='https://forms.gle/rh6TSAB88bA9CjU37' className='footer-option' target='_blank'>
+      <a href='https://forms.gle/rh6TSAB88bA9CjU37' className='footer-option' target='_blank' rel="noreferrer">
         Únete a nuestro newsletter
       </a>
       <div className='contact-container'>

@@ -33,7 +33,7 @@ const Banner: React.FC<Props> = ({ bannerImage, bannerImageMobile, bannerTitleMo
           >
             Quiero saber más
           </a>
-          <a href='https://tally.so/r/ob9bAV' target='_blank' className='button-banner'>
+          <a href='https://tally.so/r/ob9bAV' target='_blank' className='button-banner' rel="noreferrer">
             Pre-order
           </a>
         </div>

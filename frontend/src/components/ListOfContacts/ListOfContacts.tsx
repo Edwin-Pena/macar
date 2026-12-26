@@ -11,7 +11,7 @@ const ListOfContacts: React.FC<Props> = ({ className }) => {
         <a
           href="https://www.instagram.com/macar.official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           target="_blank"
-          className="list-link"
+          className="list-link" rel="noreferrer"
         >
           Instagram
         </a>
@@ -20,7 +20,7 @@ const ListOfContacts: React.FC<Props> = ({ className }) => {
         <a
           href="https://wa.me/message/3P477DCCBAZLH1"
           target="_blank"
-          className="list-link"
+          className="list-link" rel="noreferrer"
         >
           WhatsApp
         </a>
@@ -29,7 +29,7 @@ const ListOfContacts: React.FC<Props> = ({ className }) => {
         <a
           href="https://www.tiktok.com/@macar.official?_t=ZS-8uXhPApTOvI&_r=1"
           target="_blank"
-          className="list-link"
+          className="list-link" rel="noreferrer"
         >
           TikTok
         </a>
@@ -38,7 +38,7 @@ const ListOfContacts: React.FC<Props> = ({ className }) => {
         <a
           href="mailto:team.macar@gmail.com"
           target="_blank"
-          className="list-link"
+          className="list-link" rel="noreferrer"
         >
           Correo
         </a>
